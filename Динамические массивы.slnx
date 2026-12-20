@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Динамические массивы/Динамические массивы.vcxproj" Id="e3b856f6-073c-4dd3-b164-0823284969a5" />
+</Solution>
